@@ -76,6 +76,8 @@ Highlights are defined in `assets/js/posts-data.js`, one card per event or achie
 python tools/build_post_photos.py "C:/Users/evans/Desktop/LinkedIn_SS/Original_Posts"
 ```
 
+**Typographic covers:** the DEEP Day and HARVEST cards use covers drawn by `python tools/build_text_covers.py` (saved to `assets/src/posts/`) until event photos are added. To switch to photos, put them in that card's `ORDER` entry and update `photos` in `posts-data.js`.
+
 **Cards without photos** (none at the moment) can use `screenshot: { img, w, h }` in place of `key` and `photos`. They need `assets/posts/post-NN.webp` and a 452 px-tall `post-NN-thumb.webp` top crop:
 
 ```bash

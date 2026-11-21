@@ -23,6 +23,8 @@ ROOT = Path(__file__).resolve().parent.parent
 OUT = ROOT / "assets" / "posts" / "photos"
 
 ORDER = {
+    "deepday": ["assets/src/posts/cover-deepday.png"],  # typographic cover until event photos are added
+    "harvest": ["assets/src/posts/cover-harvest.png"],  # typographic cover until event photos are added
     "01": [("01", 1)],
     "02": [("02", 1), ("02", 2)],
     "fico": [("04", 1), ("04", 2), ("04", 3), ("03", 1), ("03", 2), ("03", 3)],  # start + wrap-up

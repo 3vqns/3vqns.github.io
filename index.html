@@ -53,7 +53,7 @@
     "address": { "@type": "PostalAddress", "addressLocality": "Dover", "addressRegion": "DE", "addressCountry": "US" },
     "alumniOf": { "@type": "CollegeOrUniversity", "name": "Delaware State University", "url": "https://www.desu.edu/" },
     "affiliation": { "@type": "CollegeOrUniversity", "name": "Delaware State University" },
-    "knowsAbout": ["Software Engineering", "Artificial Intelligence", "Machine Learning", "Computer Vision", "Data Science", "Python", "Java", "JavaScript", "TypeScript", "C++", "SQL", "React", "Next.js", "FastAPI", "PyTorch", "YOLO", "scikit-learn", "Supabase", "PostgreSQL"],
+    "knowsAbout": ["Software Engineering", "Artificial Intelligence", "Machine Learning", "Computer Vision", "Data Science", "Python", "Java", "JavaScript", "TypeScript", "C++", "SQL", "React", "Next.js", "FastAPI", "PyTorch", "YOLO", "scikit-learn", "Three.js", "Streamlit", "Supabase", "PostgreSQL"],
     "sameAs": ["https://www.linkedin.com/in/evansiii", "https://github.com/3vqns"]
   }
   </script>
@@ -145,7 +145,7 @@
           </header>
           <div class="prose" data-reveal>
             <p>I'm Evans Armantrading III, a Computer Science senior at Delaware State University focused on software engineering and AI. This past summer I was a Data Science Intern at FICO in San Diego, where I worked on network-intrusion data, from unifying 2.4M traffic flows to raising detection AUC from 0.909 to 0.968.</p>
-            <p>Since July 2024 I've been a research intern with DSU's CIBiLI lab, where I built a YOLOv8 pipeline that detects fish breaching from rivers to support conservation work. Outside the lab I build full-stack products at hackathons, including PictureMe and Smooth-Cruize, both first-place projects. I also founded Evans Estates LLC, a real estate investment and renovation company.</p>
+            <p>Since July 2024 I've been a research intern with DSU's CIBiLI lab, where I built a YOLOv8 pipeline that detects fish breaching from rivers to support conservation work. Outside the lab I build full-stack products at hackathons, including PictureMe, Smooth-Cruize, and HARVEST, all first-place projects. This fall I led the technical build for Illuminate, which won 1st place and $40K at DSU's Barclays-sponsored DEEP Day Global Innovation Challenge. I also founded Evans Estates LLC, a real estate investment and renovation company.</p>
           </div>
           <dl class="facts" data-reveal>
             <div><dt>Based in</dt><dd>Dover, DE</dd></div>
@@ -158,10 +158,10 @@
 
       <div class="container">
         <ul class="readout" data-reveal aria-label="Recognition">
-          <li><span class="readout__value">2×</span><span class="readout__label">Hackathon winner, 1st place at DSU and UD</span></li>
+          <li><span class="readout__value">$40K</span><span class="readout__label">1st place, DEEP Day Global Innovation Challenge</span></li>
+          <li><span class="readout__value">3×</span><span class="readout__label">Hackathon winner, 1st place at HornetHacks, UD HenHacks, and MS-CC Data to Harvest</span></li>
           <li><span class="readout__value">1st</span><span class="readout__label">Research presentation, 2025 Mid-Atlantic Fisheries Society conference</span></li>
           <li><span class="readout__value">1st</span><span class="readout__label">FICO Educational Analytics Challenge</span></li>
-          <li><span class="readout__value">4×</span><span class="readout__label">Dean's List</span></li>
         </ul>
       </div>
     </section>
@@ -252,9 +252,60 @@
         </header>
 
         <div class="project-grid">
-          <article class="project project--wide" data-reveal aria-labelledby="p-smooth">
+          <article class="project project--wide" data-reveal aria-labelledby="p-illuminate">
             <div class="project__top">
               <span class="project__num">01</span>
+              <span class="badge">DEEP Day · 1st Place · $40K</span>
+              <span class="project__date">Fall 2026</span>
+            </div>
+            <h3 class="project__title" id="p-illuminate">Illuminate</h3>
+            <p class="project__desc">A B2B solar-plus-battery energy platform for businesses facing unreliable power, with a proposed pilot in Nigeria.</p>
+            <ul class="project__points">
+              <li>Led technical development for a four-person team of computer science and business majors.</li>
+              <li>Won 1st place and $40K at DSU's Barclays-sponsored DEEP Day Global Innovation Challenge.</li>
+              <li>Built a live outage-alert dashboard on Netlify and demoed it to judges across more than 100 connected phones.</li>
+              <li>Developed an interactive Three.js 3D model of the proposed energy hub.</li>
+            </ul>
+            <ul class="chips" aria-label="Tech used"><li>JavaScript</li><li>Three.js</li><li>Netlify</li></ul>
+            <p class="project__links"><a class="link" href="https://illuminate1.netlify.app/" rel="noopener">Live site <span aria-hidden="true">↗</span></a> <a class="link" href="https://illuminate1.netlify.app/3d" rel="noopener">3D hub <span aria-hidden="true">↗</span></a></p>
+          </article>
+
+          <article class="project" data-reveal aria-labelledby="p-harvest">
+            <div class="project__top">
+              <span class="project__num">02</span>
+              <span class="badge">MS-CC Hackathon · 1st Place</span>
+              <span class="project__date">Fall 2026</span>
+            </div>
+            <h3 class="project__title" id="p-harvest">HARVEST</h3>
+            <p class="project__desc">A 24-hour build that helps USDA planners decide where drought relief should go first.</p>
+            <ul class="project__points">
+              <li>Machine-learning model of crop insurance payouts: its top 20 counties captured 54% of actual drought payouts, against 26% for the USDA trigger baseline.</li>
+              <li>Streamlit app with county maps, crop-loss scenarios through 2030, and interactive 3D drought views.</li>
+              <li>Built on public USDA, U.S. Drought Monitor, NOAA, and NASA data.</li>
+            </ul>
+            <ul class="chips" aria-label="Tech used"><li>Python</li><li>scikit-learn</li><li>Streamlit</li><li>Plotly</li><li>Three.js</li></ul>
+            <p class="project__links"><a class="link" href="https://github.com/Collegiates/HARVEST" rel="noopener">GitHub <span aria-hidden="true">↗</span></a></p>
+          </article>
+
+          <article class="project" data-reveal aria-labelledby="p-vibecheck">
+            <div class="project__top">
+              <span class="project__num">03</span>
+              <span class="badge">BE Smart Hackathon · 2nd Place</span>
+              <span class="project__date">Fall 2026</span>
+            </div>
+            <h3 class="project__title" id="p-vibecheck">VIBECHECK</h3>
+            <p class="project__desc">A plain-English security check for small-business apps built with AI tools like Lovable and Bolt, built with team The Hive at the BLACK ENTERPRISE BE Smart Hackathon.</p>
+            <ul class="project__points">
+              <li>Scans a booking or ordering app and shows, with masked proof, which customer data it exposes and who can see it.</li>
+              <li>Checks the app's database access rules against the owner's own answers about who should see what, read-only.</li>
+              <li>Writes a fix prompt for the owner's AI builder, then rescans to confirm the fix worked without locking out staff.</li>
+            </ul>
+            <ul class="chips" aria-label="Tech used"><li>React</li><li>TypeScript</li><li>Netlify Functions</li><li>Supabase</li><li>Playwright</li><li>Claude API</li></ul>
+          </article>
+
+          <article class="project project--wide" data-reveal aria-labelledby="p-smooth">
+            <div class="project__top">
+              <span class="project__num">04</span>
               <span class="badge">UD Hackathon · 1st Place</span>
               <span class="project__date">Spring 2026</span>
             </div>
@@ -272,7 +323,7 @@
 
           <article class="project" data-reveal aria-labelledby="p-pictureme">
             <div class="project__top">
-              <span class="project__num">02</span>
+              <span class="project__num">05</span>
               <span class="badge">DSU Hackathon · 1st Place</span>
               <span class="project__date">Spring 2026</span>
             </div>
@@ -289,7 +340,7 @@
 
           <article class="project" data-reveal aria-labelledby="p-poultry">
             <div class="project__top">
-              <span class="project__num">03</span>
+              <span class="project__num">06</span>
               <span class="project__date">Fall 2025 – Spring 2026</span>
             </div>
             <h3 class="project__title" id="p-poultry">PoultryGuard</h3>
@@ -321,11 +372,11 @@
           </section>
           <section class="skill-group" data-reveal aria-labelledby="sk-fw">
             <h3 id="sk-fw" class="skill-group__title">Frameworks &amp; ML</h3>
-            <ul class="chips chips--lg"><li>FastAPI</li><li>Next.js</li><li>React</li><li>Tailwind CSS</li><li>PyTorch</li><li>YOLO</li><li>scikit-learn</li><li>TabSyn</li></ul>
+            <ul class="chips chips--lg"><li>FastAPI</li><li>Next.js</li><li>React</li><li>Tailwind CSS</li><li>PyTorch</li><li>YOLO</li><li>scikit-learn</li><li>TabSyn</li><li>Three.js</li><li>Streamlit</li></ul>
           </section>
           <section class="skill-group" data-reveal aria-labelledby="sk-tools">
             <h3 id="sk-tools" class="skill-group__title">Cloud, data &amp; tools</h3>
-            <ul class="chips chips--lg"><li>PostgreSQL</li><li>Supabase</li><li>REST APIs</li><li>Google Gemini API</li><li>Git</li></ul>
+            <ul class="chips chips--lg"><li>PostgreSQL</li><li>Supabase</li><li>REST APIs</li><li>Google Gemini API</li><li>Netlify</li><li>Vercel</li><li>Git</li></ul>
           </section>
           <section class="skill-group" data-reveal aria-labelledby="sk-os">
             <h3 id="sk-os" class="skill-group__title">Operating systems</h3>
@@ -411,8 +462,10 @@
           <div class="honors" data-reveal>
             <h3 class="honors__title">Recognitions &amp; certifications</h3>
             <ul class="honors__list">
+              <li><span class="honors__mark" aria-hidden="true"></span>1st Place and $40K, DEEP Day Global Innovation Challenge (Barclays)</li>
+              <li><span class="honors__mark" aria-hidden="true"></span>3× Hackathon Winner (HornetHacks, UD HenHacks, MS-CC Data to Harvest)</li>
+              <li><span class="honors__mark" aria-hidden="true"></span>2nd Place, BLACK ENTERPRISE BE Smart Hackathon 2026</li>
               <li><span class="honors__mark" aria-hidden="true"></span>FICO Challenge Winner</li>
-              <li><span class="honors__mark" aria-hidden="true"></span>2× Hackathon Winner</li>
               <li><span class="honors__mark" aria-hidden="true"></span>Speaker, 2025 Mid-Atlantic Chapter of the American Fisheries Society Conference</li>
               <li><span class="honors__mark" aria-hidden="true"></span>1890 Scholar</li>
               <li><span class="honors__mark" aria-hidden="true"></span>Google Cybersecurity Certification (Coursera)</li>

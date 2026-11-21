@@ -18,6 +18,27 @@
 */
 window.POSTS = [
   {
+    key: "deepday", photos: 1, posts: ["deepday"], featured: true, cats: ["award", "project"],
+    alt: "Cover card: Illuminate, 1st place and $40K at the DEEP Day Global Innovation Challenge",
+    title: "Illuminate wins DEEP Day: 1st place and $40K",
+    quotes: ["I’m proud to share that my team won the Delaware Executive Exchange Program (DEEP) Day competition, hosted by the Delaware State University College of Business!"],
+    summary: "Illuminate tackles unreliable electricity with a solar-plus-battery hub, with a proposed pilot in Nigeria. The team of four computer science and business students backed the pitch with an AI-powered outage dashboard and an interactive 3D hub model, and took first place in the Barclays-sponsored challenge.",
+    url: "",
+    links: [
+      { label: "Illuminate", href: "https://illuminate1.netlify.app/" },
+      { label: "3D hub model", href: "https://illuminate1.netlify.app/3d" }
+    ]
+  },
+  {
+    key: "harvest", photos: 1, posts: ["harvest"], featured: true, cats: ["award", "project"],
+    alt: "Cover card: HARVEST, 1st place at the MS-CC Data to Harvest Hackathon",
+    title: "HARVEST takes 1st at the MS-CC Data to Harvest Hackathon",
+    quotes: ["24 hours. One challenge. A first-place finish."],
+    summary: "A 24-hour build that asks where drought relief should go first. HARVEST combines machine learning, county maps, and 3D drought views for USDA planners; in testing, its top 20 counties captured 54% of actual drought insurance payouts, against 26% for the USDA trigger baseline.",
+    url: "",
+    links: [{ label: "GitHub", href: "https://github.com/Collegiates/HARVEST" }]
+  },
+  {
     key: "02", photos: 2, posts: ["02"], featured: true, cats: ["research", "career"],
     alt: "Evans standing beside a research poster display at the AWS MLU AI Symposium", pos: "50% 35%",
     title: "Presenting FICO research at the AWS MLU Symposium",
