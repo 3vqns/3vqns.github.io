@@ -88,7 +88,7 @@ save_webp(c.convert("RGB"), OUT / "grain.webp", 70)
 
 # --- Headshot: 4:5 crop centred on the face ------------------------------
 # Source: assets/src/headshot-original.jpg. FACE_X is the face's horizontal centre (0-1).
-FACE_X = 0.478
+FACE_X = 0.468
 hs = ImageOps.exif_transpose(Image.open(SRC / "headshot-original.jpg")).convert("RGB")
 ch = hs.height if hs.width / hs.height > 0.8 else round(hs.width / 0.8)
 cw = round(ch * 0.8)
